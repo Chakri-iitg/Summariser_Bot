@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-cohere
+langchain-groq
+cohere
+pypdf
+chromadb
+sentence-transformers
+googletrans==4.0.0-rc1
+validators
+unstructured
+youtube_transcript_api
+pytube
+python-dotenv
